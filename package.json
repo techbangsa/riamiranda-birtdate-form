@@ -1,0 +1,15 @@
+{
+  "name": "ria-miranda-birthdate-server",
+  "version": "1.0.0",
+  "description": "Middleware proxy server for saving customer birthdate to Shopify metafield",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
